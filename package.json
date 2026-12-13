@@ -1,0 +1,1 @@
+{"description":"Mademoiselle at Dawn — an original DIY perfume recipe inspired by Coco Mademoiselle's public notes","engines":{"node":">=22"},"license":"MIT","name":"u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
